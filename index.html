@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maddie Carroll, PhD | Access Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-color: #0d0d0d;
+            --accent-red: #d32f2f;
+            --glass-bg: rgba(255, 255, 255, 0.05);
+            --glass-border: rgba(255, 255, 255, 0.1);
+            --text-main: #e0e0e0;
+            --text-dim: #a0a0a0;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            font-family: 'Inter', sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background: radial-gradient(circle at top right, #1a0505, #0d0d0d);
+        }
+
+        .container {
+            width: 90%;
+            max-width: 450px;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .profile-header h1 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        .profile-header p {
+            color: var(--accent-red);
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        .motto {
+            font-style: italic;
+            color: var(--text-dim);
+            font-size: 0.85rem;
+            margin-bottom: 40px;
+            border-left: 2px solid var(--accent-red);
+            padding-left: 15px;
+            display: inline-block;
+        }
+
+        .links-grid {
+            display: grid;
+            gap: 15px;
+        }
+
+        .glass-button {
+            background: var(--glass-bg);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid var(--glass-border);
+            padding: 20px;
+            border-radius: 12px;
+            text-decoration: none;
+            color: var(--text-main);
+            font-weight: 500;
+            transition: all 0.3s ease;
+            display: block;
+        }
+
+        .glass-button:hover {
+            background: rgba(211, 47, 47, 0.1);
+            border-color: var(--accent-red);
+            transform: translateY(-3px);
+        }
+
+        .glass-button span {
+            display: block;
+            font-size: 0.7rem;
+            color: var(--text-dim);
+            margin-top: 4px;
+            text-transform: uppercase;
+        }
+
+        .contact-footer {
+            margin-top: 50px;
+            font-size: 0.8rem;
+        }
+
+        .contact-footer a {
+            color: var(--text-main);
+            text-decoration: none;
+            margin: 0 10px;
+            border-bottom: 1px solid var(--accent-red);
+        }
+
+        .wallet-address {
+            margin-top: 20px;
+            font-family: monospace;
+            font-size: 0.7rem;
+            color: var(--text-dim);
+            background: #1a1a1a;
+            padding: 10px;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="profile-header">
+        <h1>Maddie Carroll, PhD</h1>
+        <p>Architect & Consultant</p>
+    </div>
+
+    <div class="motto">
+        "Check, Document, Execute."
+    </div>
+
+    <div class="links-grid">
+        <a href="https://chewyzworld.com" class="glass-button">
+            ChewyzWorld LLC
+            <span>Official Company Construct</span>
+        </a>
+        <a href="https://lab.czwx.xyz" class="glass-button">
+            The Technical Lab
+            <span>Proxmox / SBC / Project Logs</span>
+        </a>
+        <a href="https://journey.czwx.xyz" class="glass-button">
+            Philosophical Logs
+            <span>The Wanderer's Journey</span>
+        </a>
+        <a href="mailto:ceo@chewyzworld.com" class="glass-button">
+            Secure Contact
+            <span>Inquiries & Consultation</span>
+        </a>
+    </div>
+
+    <div class="contact-footer">
+        <a href="https://github.com/maddie-czwx">GitHub</a>
+        <a href="https://linkedin.com">LinkedIn</a>
+    </div>
+
+    <div class="wallet-address">
+        BTC: czwx078.digitalwallet
+    </div>
+</div>
+
+</body>
+</html>
